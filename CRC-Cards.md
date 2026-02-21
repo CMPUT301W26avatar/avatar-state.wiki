@@ -132,5 +132,9 @@ DB storage/retrieval classes: persistent data repositories that Services can acc
 UI classes: classes that communicate between profiles (user, entrant, admin, organizer) and services
 - Map UI flowchart components to profiles, and the services that will be initiated by the UI components
 
+# README: 
+- I was being kind of hardcore in some of the domain model definitions
+- i.e. something like NotificationPref can be reduced down to only being an attribute inside of the User class, and the NotificationService just queries the class attribute from the User class, but I would rather detail more, and reduce later, than make huge domain models that need to be split up later.
+
 
 
