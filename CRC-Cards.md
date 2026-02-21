@@ -127,8 +127,10 @@
 # TO IMPLEMENT...
 Service classes: classes that perform at the application level 
 - EventService, ImageService, DeviceIDService, QRCodeService, ExportCSVService, NotifcationService, InvitationService, WaitlistService, EventService
+
 DB storage/retrieval classes: persistent data repositories that Services can access
 - EventRepo, ProfileRepo, WaitlistRepo, InvitationRepo, ImageRepo, NotificationRepo, RegistrationRepo 
+
 UI classes: classes that communicate between profiles (user, entrant, admin, organizer) and services
 - Map UI flowchart components to profiles, and the services that will be initiated by the UI components
 
