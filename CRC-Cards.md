@@ -119,6 +119,8 @@
 |...| QRCodeService | 
 
 # Class: DeviceID
+|Role| Collaborator |
+|---|---|
 |...| User | 
 |... | DeviceIDService
 
