@@ -1,5 +1,5 @@
 # [Figma File](https://www.figma.com/design/AWFOO9LfySNJ0wKgErrpxJ/cmput-301?node-id=0-1&p=f&t=KR6XnjBdCGYU5pHc-0)
-# [Storyboard Sequences] (https://www.figma.com/design/AWFOO9LfySNJ0wKgErrpxJ/cmput-301?node-id=70-5519&p=f&t=X6Y8xtzjc2u9mVJ3-0)
+# [Storyboard Sequences](https://www.figma.com/design/AWFOO9LfySNJ0wKgErrpxJ/cmput-301?node-id=70-5519&p=f&t=X6Y8xtzjc2u9mVJ3-0)
 
 User Interface Mockup
 
