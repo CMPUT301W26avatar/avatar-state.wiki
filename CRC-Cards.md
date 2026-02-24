@@ -1,6 +1,6 @@
 |        Event                |             Entrant             |
 | ----------------------------------- | ----------------------------------- |
-| <img width="500" height="428" alt="image" src="https://github.com/user-attachments/assets/ff434a5b-d35d-471b-8a26-39cbfd7251cf" /> | <img width="547" height="420" alt="image" src="https://github.com/user-attachments/assets/8214b4de-e8da-4574-abf6-878ef6ace35e" /> |
+| <img width="500" height="378" alt="image" src="https://github.com/user-attachments/assets/ff434a5b-d35d-471b-8a26-39cbfd7251cf" /> | <img width="547" height="420" alt="image" src="https://github.com/user-attachments/assets/8214b4de-e8da-4574-abf6-878ef6ace35e" /> |
 
 
 |          Organizer              |           Admin               |
