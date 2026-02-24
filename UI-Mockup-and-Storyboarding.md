@@ -3,7 +3,7 @@
 [Event Lottery Android App.pdf](https://github.com/user-attachments/files/25532967/Event.Lottery.Android.App.pdf)
 ces](https://www.figma.com/board/42npvuakhfjeSroi31j1Ws/Event-Lottery-Android-App?node-id=0-1&p=f&t=YH8IvWBhwYOy40GF-0)
 
-<img width="7000" height="7000" alt="Event Lottery Android App (1)" src="https://github.com/user-attachments/assets/f580956f-96f5-41bc-9840-63dd1e1a4247" />
+<img alt="Event Lottery Android App (1)" src="https://github.com/user-attachments/assets/f580956f-96f5-41bc-9840-63dd1e1a4247" />
 
 
 # User Interface Mockup
