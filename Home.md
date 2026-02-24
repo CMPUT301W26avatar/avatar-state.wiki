@@ -20,6 +20,4 @@ This is the official Wiki for the CMPUT 301 Project made by Team 38 aka team ava
 ## Initial Phase
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W26avatar/avatar/wiki/Initial-User-Interface-Mockups-and-Storyboard-Sequences)
 
-## UI Mockup
-https://www.figma.com/design/AWFOO9LfySNJ0wKgErrpxJ/cmput-301?node-id=0-1&p=f&t=KR6XnjBdCGYU5pHc-0
 
