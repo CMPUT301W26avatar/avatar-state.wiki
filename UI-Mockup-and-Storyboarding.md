@@ -1,7 +1,10 @@
-# [...](https://www.figma.com/design/AWFOO9LfySNJ0wKgErrpxJ/cmput-301?node-id=0-1&p=f&t=KR6XnjBdCGYU5pHc-0)
+# [Figma File](https://www.figma.com/design/AWFOO9LfySNJ0wKgErrpxJ/cmput-301?node-id=0-1&p=f&t=KR6XnjBdCGYU5pHc-0)
 
 User Interface Mockup
+
+# joined Event
 <img width="412" height="917" alt="Activities" src="https://github.com/user-attachments/assets/e2acba5f-4993-44b3-9c7d-d5e4a5521876" />
+#
 <img width="412" height="917" alt="Activities_ Filters" src="https://github.com/user-attachments/assets/6786aa42-66e4-4734-996b-76adbb1c47cf" />
 <img width="412" height="917" alt="Checking In" src="https://github.com/user-attachments/assets/4157c48b-ba83-40cb-ab4c-c490f227f3a6" />
 <img width="412" height="917" alt="Create events" src="https://github.com/user-attachments/assets/7d86b368-5bd5-4ecc-90f4-d71c7440f099" />
