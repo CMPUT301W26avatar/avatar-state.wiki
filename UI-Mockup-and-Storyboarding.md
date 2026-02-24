@@ -1,14 +1,17 @@
 [...](https://www.figma.com/design/AWFOO9LfySNJ0wKgErrpxJ/cmput-301?node-id=0-1&p=f&t=KR6XnjBdCGYU5pHc-0)
-<img width="897" height="620" alt="image" src="https://github.com/user-attachments/assets/582ab352-3a7e-4db0-ae7d-1d5c27aa440b" />
 
 # Sign in + Register + log out UI
-<img width="412" height="917" alt="Activities" src="https://github.com/user-attachments/assets/bb0c6ef8-3610-4577-849f-3f7bf9fa3265" />
+<img width="897" height="620" alt="sign in" src="https://github.com/user-attachments/assets/582ab352-3a7e-4db0-ae7d-1d5c27aa440b" />
 
 # Home Screen
 <img width="412" height="917" alt="Home Page" src="https://github.com/user-attachments/assets/d6353b7d-0cca-4c0b-9068-31442bfd888e" />
 
 # Clicking Search Bar --> Activities Filter page
 <img width="412" height="917" alt="Activities_ Filters" src="https://github.com/user-attachments/assets/5ab55235-e756-4107-bce7-ce5ff9d7a8f9" />\
+
+# Activities Page
+<img width="412" height="917" alt="Activities" src="https://github.com/user-attachments/assets/bb0c6ef8-3610-4577-849f-3f7bf9fa3265" />
+
 
 <img width="412" height="917" alt="Checking In" src="https://github.com/user-attachments/assets/0a1a7b36-41ba-4971-bf8f-481e32e35df8" />
 <img width="412" height="917" alt="Create events" src="https://github.com/user-attachments/assets/a3d5f98d-39ef-43b3-8eeb-daa3bd535b3f" />
