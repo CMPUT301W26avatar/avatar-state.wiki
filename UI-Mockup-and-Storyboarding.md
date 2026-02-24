@@ -10,7 +10,7 @@
 <img width="412" height="917" alt="Sign up" src="https://github.com/user-attachments/assets/3439f7c4-7807-4400-a9b3-5a8825063038" />
 
 ## Confirm Log Out
-<img width="412" height="917" alt="Profile" src="https://github.com/user-attachments/assets/723199c4-4a3d-46cf-88df-5f82caddad0d" />
+<img width="300" height="661" alt="image" src="https://github.com/user-attachments/assets/db3e6b34-be51-41d9-bca1-9e84feea54b8" />
 
 ## Activies
 <img width="412" height="917" alt="Activities" src="https://github.com/user-attachments/assets/e2acba5f-4993-44b3-9c7d-d5e4a5521876" />
