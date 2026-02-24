@@ -66,12 +66,20 @@ User Interface Mockup
 <img width="412" height="917" alt="waiting list-1" src="https://github.com/user-attachments/assets/cd8e55d4-b6b2-40e8-b38d-2175fd5f7a3c" />
 
 # Admin View
+# Admin Profile/Settings
 <img width="412" height="917" alt="Profile for admin" src="https://github.com/user-attachments/assets/4c08f7fa-0b98-49b2-b7d7-9a3cf55d8a32" />
+
+# Browse All Images
+<img width="412" height="917" alt="Browse Images" src="https://github.com/user-attachments/assets/6fcc4a58-dc3e-4479-8a9b-cdfa7bfe4c64" />
+
+# View and Delete Image
 <img width="412" height="917" alt="View Photo" src="https://github.com/user-attachments/assets/92e960be-8647-4552-81ec-36122b275013" />
+
+
 <img width="412" height="917" alt="Remove Image" src="https://github.com/user-attachments/assets/8228fdb0-63fd-419f-8929-d33cf3e90cbc" />
 
 <img width="412" height="917" alt="Browse Events" src="https://github.com/user-attachments/assets/fe6d12d9-eab1-4bf2-afd5-06d4b2edc5cb" />
-<img width="412" height="917" alt="Browse Images" src="https://github.com/user-attachments/assets/6fcc4a58-dc3e-4479-8a9b-cdfa7bfe4c64" />
+
 <img width="412" height="917" alt="Browse Profiles" src="https://github.com/user-attachments/assets/f44ce4a2-1acc-4678-ae8c-6522de0fbf62" />
 <img width="412" height="917" alt="Browse Profiles_ sort" src="https://github.com/user-attachments/assets/56798333-c802-436a-8a95-061618cfee94" />
 <img width="412" height="917" alt="Filter" src="https://github.com/user-attachments/assets/6deaaed7-ddd3-40f6-b930-782409ad5fbb" />
