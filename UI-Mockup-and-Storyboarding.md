@@ -75,12 +75,20 @@ User Interface Mockup
 # View and Delete Image
 <img width="412" height="917" alt="View Photo" src="https://github.com/user-attachments/assets/92e960be-8647-4552-81ec-36122b275013" />
 
-
-<img width="412" height="917" alt="Remove Image" src="https://github.com/user-attachments/assets/8228fdb0-63fd-419f-8929-d33cf3e90cbc" />
-
+# Browse All Events
 <img width="412" height="917" alt="Browse Events" src="https://github.com/user-attachments/assets/fe6d12d9-eab1-4bf2-afd5-06d4b2edc5cb" />
 
+# Delete Event
+<img width="412" height="917" alt="Remove Image" src="https://github.com/user-attachments/assets/8228fdb0-63fd-419f-8929-d33cf3e90cbc" />
+
+# Browse All Profiles
 <img width="412" height="917" alt="Browse Profiles" src="https://github.com/user-attachments/assets/f44ce4a2-1acc-4678-ae8c-6522de0fbf62" />
+
+# Sort
 <img width="412" height="917" alt="Browse Profiles_ sort" src="https://github.com/user-attachments/assets/56798333-c802-436a-8a95-061618cfee94" />
+
+# Filter
 <img width="412" height="917" alt="Filter" src="https://github.com/user-attachments/assets/6deaaed7-ddd3-40f6-b930-782409ad5fbb" />
+
+# Notification Log
 <img width="412" height="917" alt="Notification Log" src="https://github.com/user-attachments/assets/82f09151-3f98-488f-b3e1-bc44fcafbc6d" />
