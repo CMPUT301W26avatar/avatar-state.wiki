@@ -2,6 +2,15 @@
 
 User Interface Mockup
 
+# Login
+<img width="412" height="917" alt="Login" src="https://github.com/user-attachments/assets/a9438fa3-c8fb-4109-90d2-6437a03cb7c7" />
+
+# Sign Up
+<img width="412" height="917" alt="Sign up" src="https://github.com/user-attachments/assets/3439f7c4-7807-4400-a9b3-5a8825063038" />
+
+# Confirm Log Out
+<img width="412" height="917" alt="Profile" src="https://github.com/user-attachments/assets/723199c4-4a3d-46cf-88df-5f82caddad0d" />
+
 # Activies
 <img width="412" height="917" alt="Activities" src="https://github.com/user-attachments/assets/e2acba5f-4993-44b3-9c7d-d5e4a5521876" />
 
