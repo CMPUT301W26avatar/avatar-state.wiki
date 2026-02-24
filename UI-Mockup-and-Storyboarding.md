@@ -46,6 +46,13 @@ User Interface Mockup
 
 # Polling from Wailist
 <img width="412" height="917" alt="Roll Time" src="https://github.com/user-attachments/assets/9ee13833-c33f-4eae-98d2-0a9b176ed91e" />
+
+# Manage Events as Organizer, see full waiting list
 <img width="412" height="917" alt="waiting list" src="https://github.com/user-attachments/assets/771151a4-db3b-46d2-9584-42de2bc189ad" />
-<img width="412" height="917" alt="waiting list-1" src="https://github.com/user-attachments/assets/cd8e55d4-b6b2-40e8-b38d-2175fd5f7a3c" />
+
+# Map of where all Invitees are joining from 
 <img width="412" height="917" alt="waiting list-2" src="https://github.com/user-attachments/assets/1c607e7a-3bc3-4645-ab8d-ba1ee0de0c2e" />
+
+# Waiting List, See who accepted, Declined, and Reroll
+<img width="412" height="917" alt="waiting list-1" src="https://github.com/user-attachments/assets/cd8e55d4-b6b2-40e8-b38d-2175fd5f7a3c" />
+
