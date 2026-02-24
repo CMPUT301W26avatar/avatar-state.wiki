@@ -2,7 +2,6 @@
 # [Storyboard Sequences](https://www.figma.com/board/42npvuakhfjeSroi31j1Ws/Event-Lottery-Android-App?node-id=0-1&p=f&t=YH8IvWBhwYOy40GF-0)
 https://www.figma.com/board/42npvuakhfjeSroi31j1Ws/Event-Lottery-Android-App?node-id=0-1&p=f&t=YH8IvWBhwYOy40GF-0
 <img width="1040" height="753" alt="image" src="https://github.com/user-attachments/assets/771b2656-610c-4a61-bb55-a66fd0a6596b" />
-<img width="12642" height="9445" alt="Event Lottery Android App" src="https://github.com/user-attachments/assets/6eadcdd4-dd5c-4769-ae8e-95faadc5b572" />
 
 
 # User Interface Mockup
