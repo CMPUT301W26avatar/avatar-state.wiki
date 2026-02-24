@@ -26,12 +26,22 @@ User Interface Mockup
 # Create QR code
 <img width="412" height="917" alt="Edit events-1" src="https://github.com/user-attachments/assets/97930a09-37af-4ece-a045-eca6c273bc02" />
 
-
+# Event Page, Join Event
 <img width="412" height="917" alt="Event Page" src="https://github.com/user-attachments/assets/11c1d055-7bbf-421d-9623-28faebdbe9dd" />
+
+# Find Events
 <img width="412" height="917" alt="Find Activies" src="https://github.com/user-attachments/assets/4a7a08bf-c81b-45f3-94c2-8583066d43ba" />
+
+# Home Page
 <img width="412" height="917" alt="Home Pag" src="https://github.com/user-attachments/assets/5109d975-559d-49cf-9999-6d583f33c572" />
+
+# Manage Events as Organizer
 <img width="412" height="917" alt="Mange events" src="https://github.com/user-attachments/assets/181f37cb-273a-4c02-9d62-83dac09135dd" />
+
+# Manage Events Sort
 <img width="412" height="917" alt="Mange events_ sort" src="https://github.com/user-attachments/assets/4ae4dbfc-8c66-49
+
+# Rolling
 <img width="412" height="917" alt="Profile" src="https://github.com/user-attachments/assets/b2dc63ee-ba42-4637-8595-a479016aa019" />
 fa-bad9-2395477ed8f0" />
 <img width="412" height="917" alt="Roll Time" src="https://github.com/user-attachments/assets/9ee13833-c33f-4eae-98d2-0a9b176ed91e" />
