@@ -1,54 +1,22 @@
 # [...](https://www.figma.com/design/AWFOO9LfySNJ0wKgErrpxJ/cmput-301?node-id=0-1&p=f&t=KR6XnjBdCGYU5pHc-0)
 
 User Interface Mockup
-
-# Sign in + Register + log out UI
-<img width="897" height="620" alt="sign in" src="https://github.com/user-attachments/assets/582ab352-3a7e-4db0-ae7d-1d5c27aa440b" />
-
-# Home Screen
-<img width="412" height="917" alt="Home Page" src="https://github.com/user-attachments/assets/d6353b7d-0cca-4c0b-9068-31442bfd888e" />
-
-# Activities Filter page
-<img width="412" height="917" alt="Activities_ Filters" src="https://github.com/user-attachments/assets/2ab09942-a5ed-46ab-89df-16779b82aa57" />
-
-
-# Activities Page
-<img width="412" height="917" alt="Activities" src="https://github.com/user-attachments/assets/bb0c6ef8-3610-4577-849f-3f7bf9fa3265" />
-
-# Find Activities
-<img width="412" height="917" alt="Find Activities" src="https://github.com/user-attachments/assets/50708dfa-af86-4913-9bd0-5e8d04b7a6f6" />
-
-# Checking In
-<img width="412" height="917" alt="Checking In" src="https://github.com/user-attachments/assets/01bd125c-a5b5-4784-9345-4abb07cc4eee" />
-
-# Find Activities
-<img width="412" height="917" alt="Find Activities" src="https://github.com/user-attachments/assets/50708dfa-af86-4913-9bd0-5e8d04b7a6f6" />
-
-# Event Page
-<img width="412" height="917" alt="Event Page" src="https://github.com/user-attachments/assets/1eb7634e-8673-442a-94e8-4222864b36a9" />
-
-# Create Events
-<img width="412" height="917" alt="Create events" src="https://github.com/user-attachments/assets/a3d5f98d-39ef-43b3-8eeb-daa3bd535b3f" />
-<img width="412" height="917" alt="Create events_ Calendar" src="https://github.com/user-attachments/assets/4c82ca45-3fdd-4d3e-9852-aca882794e59" />
-
-# Edit Events
-<img width="412" height="917" alt="Edit events" src="https://github.com/user-attachments/assets/be977287-10fd-4298-b208-0ce5af6f4cb7" />
-<img width="412" height="917" alt="Edit events_ Calendar" src="https://github.com/user-attachments/assets/79948aef-44e5-4ed3-994f-f734c5a99202" />
-<img width="412" height="917" alt="Edit events-1" src="https://github.com/user-attachments/assets/3fb0f35f-997a-4ed1-a31d-85dc10611f2d" />
-
-# Event Page
-<img width="412" height="917" alt="Event Page" src="https://github.com/user-attachments/assets/1eb7634e-8673-442a-94e8-4222864b36a9" />
-
-# Find Activities
-<img width="412" height="917" alt="Find Activities" src="https://github.com/user-attachments/assets/50708dfa-af86-4913-9bd0-5e8d04b7a6f6" />
-
-# Manage Events
-<img width="412" height="917" alt="Mange events" src="https://github.com/user-attachments/assets/6ed5eb04-59fd-4a5b-97c2-81293e06679e" />
-<img width="412" height="917" alt="Mange events_ sort" src="https://github.com/user-attachments/assets/2ef76195-487c-41eb-87b1-eaef9beabeb5" />
-
-# Profile
-<img width="412" height="917" alt="Profile" src="https://github.com/user-attachments/assets/1c644ca4-b4e6-4b36-9681-1952ecc2a60c" />
-
-# Waiting List
-<img width="412" height="917" alt="Roll Time" src="https://github.com/user-attachments/assets/6009e375-968f-479c-8573-6d434761473e" />
-<img width="412" height="917" alt="waiting list" src="https://github.com/user-attachments/assets/4cd50e03-32d8-4b2f-9e99-e0a31862d81b" />
+<img width="412" height="917" alt="Activities" src="https://github.com/user-attachments/assets/e2acba5f-4993-44b3-9c7d-d5e4a5521876" />
+<img width="412" height="917" alt="Activities_ Filters" src="https://github.com/user-attachments/assets/6786aa42-66e4-4734-996b-76adbb1c47cf" />
+<img width="412" height="917" alt="Checking In" src="https://github.com/user-attachments/assets/4157c48b-ba83-40cb-ab4c-c490f227f3a6" />
+<img width="412" height="917" alt="Create events" src="https://github.com/user-attachments/assets/7d86b368-5bd5-4ecc-90f4-d71c7440f099" />
+<img width="412" height="917" alt="Create events_ Calendar" src="https://github.com/user-attachments/assets/45c5167f-78ea-4152-8434-6342b7523b63" />
+<img width="412" height="917" alt="Edit events" src="https://github.com/user-attachments/assets/6e18502c-eac0-446e-96ce-9656eb28b3a6" />
+<img width="412" height="917" alt="Edit events_ Calendar" src="https://github.com/user-attachments/assets/1b4aeef1-f2c4-4113-be01-69dacc13a480" />
+<img width="412" height="917" alt="Edit events-1" src="https://github.com/user-attachments/assets/97930a09-37af-4ece-a045-eca6c273bc02" />
+<img width="412" height="917" alt="Event Page" src="https://github.com/user-attachments/assets/11c1d055-7bbf-421d-9623-28faebdbe9dd" />
+<img width="412" height="917" alt="Find Activies" src="https://github.com/user-attachments/assets/4a7a08bf-c81b-45f3-94c2-8583066d43ba" />
+<img width="412" height="917" alt="Home Pag" src="https://github.com/user-attachments/assets/5109d975-559d-49cf-9999-6d583f33c572" />
+<img width="412" height="917" alt="Mange events" src="https://github.com/user-attachments/assets/181f37cb-273a-4c02-9d62-83dac09135dd" />
+<img width="412" height="917" alt="Mange events_ sort" src="https://github.com/user-attachments/assets/4ae4dbfc-8c66-49
+<img width="412" height="917" alt="Profile" src="https://github.com/user-attachments/assets/b2dc63ee-ba42-4637-8595-a479016aa019" />
+fa-bad9-2395477ed8f0" />
+<img width="412" height="917" alt="Roll Time" src="https://github.com/user-attachments/assets/9ee13833-c33f-4eae-98d2-0a9b176ed91e" />
+<img width="412" height="917" alt="waiting list" src="https://github.com/user-attachments/assets/771151a4-db3b-46d2-9584-42de2bc189ad" />
+<img width="412" height="917" alt="waiting list-1" src="https://github.com/user-attachments/assets/cd8e55d4-b6b2-40e8-b38d-2175fd5f7a3c" />
+<img width="412" height="917" alt="waiting list-2" src="https://github.com/user-attachments/assets/1c607e7a-3bc3-4645-ab8d-ba1ee0de0c2e" />
