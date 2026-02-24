@@ -4,7 +4,7 @@
 ces](https://www.figma.com/board/42npvuakhfjeSroi31j1Ws/Event-Lottery-Android-App?node-id=0-1&p=f&t=YH8IvWBhwYOy40GF-0)
 
 <img alt="Event Lottery Android App (1)" src="https://github.com/user-attachments/assets/f580956f-96f5-41bc-9840-63dd1e1a4247" />
-<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/board/42npvuakhfjeSroi31j1Ws/Event-Lottery-Android-App?node-id=0-1&embed-host=share" allowfullscreen></iframe>
+
 
 # User Interface Mockup
 Sample Components From Mobile Apps – Prototyping Kit (Community), By Renata Porto
