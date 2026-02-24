@@ -2,16 +2,26 @@
 
 User Interface Mockup
 
-# joined Event
+# Activies
 <img width="412" height="917" alt="Activities" src="https://github.com/user-attachments/assets/e2acba5f-4993-44b3-9c7d-d5e4a5521876" />
-#
+# Activities_ Filters
 <img width="412" height="917" alt="Activities_ Filters" src="https://github.com/user-attachments/assets/6786aa42-66e4-4734-996b-76adbb1c47cf" />
+
+# Checking In
 <img width="412" height="917" alt="Checking In" src="https://github.com/user-attachments/assets/4157c48b-ba83-40cb-ab4c-c490f227f3a6" />
+
+# Create Events
 <img width="412" height="917" alt="Create events" src="https://github.com/user-attachments/assets/7d86b368-5bd5-4ecc-90f4-d71c7440f099" />
+# Create Events Calendar
 <img width="412" height="917" alt="Create events_ Calendar" src="https://github.com/user-attachments/assets/45c5167f-78ea-4152-8434-6342b7523b63" />
+# Edit Event
 <img width="412" height="917" alt="Edit events" src="https://github.com/user-attachments/assets/6e18502c-eac0-446e-96ce-9656eb28b3a6" />
+# Edit Event Calendar
 <img width="412" height="917" alt="Edit events_ Calendar" src="https://github.com/user-attachments/assets/1b4aeef1-f2c4-4113-be01-69dacc13a480" />
+# Create QR code
 <img width="412" height="917" alt="Edit events-1" src="https://github.com/user-attachments/assets/97930a09-37af-4ece-a045-eca6c273bc02" />
+
+
 <img width="412" height="917" alt="Event Page" src="https://github.com/user-attachments/assets/11c1d055-7bbf-421d-9623-28faebdbe9dd" />
 <img width="412" height="917" alt="Find Activies" src="https://github.com/user-attachments/assets/4a7a08bf-c81b-45f3-94c2-8583066d43ba" />
 <img width="412" height="917" alt="Home Pag" src="https://github.com/user-attachments/assets/5109d975-559d-49cf-9999-6d583f33c572" />
