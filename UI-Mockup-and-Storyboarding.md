@@ -9,7 +9,8 @@ User Interface Mockup
 <img width="412" height="917" alt="Home Page" src="https://github.com/user-attachments/assets/d6353b7d-0cca-4c0b-9068-31442bfd888e" />
 
 # Activities Filter page
-<img width="412" height="917" alt="Activities_ Filters" src="https://github.com/user-attachments/assets/5ab55235-e756-4107-bce7-ce5ff9d7a8f9" />\
+<img width="412" height="917" alt="Activities_ Filters" src="https://github.com/user-attachments/assets/2ab09942-a5ed-46ab-89df-16779b82aa57" />
+
 
 # Activities Page
 <img width="412" height="917" alt="Activities" src="https://github.com/user-attachments/assets/bb0c6ef8-3610-4577-849f-3f7bf9fa3265" />
@@ -18,7 +19,7 @@ User Interface Mockup
 <img width="412" height="917" alt="Find Activities" src="https://github.com/user-attachments/assets/50708dfa-af86-4913-9bd0-5e8d04b7a6f6" />
 
 # Checking In
-<img width="412" height="917" alt="Checking In" src="https://github.com/user-attachments/assets/0a1a7b36-41ba-4971-bf8f-481e32e35df8" />
+<img width="412" height="917" alt="Checking In" src="https://github.com/user-attachments/assets/01bd125c-a5b5-4784-9345-4abb07cc4eee" />
 
 # Find Activities
 <img width="412" height="917" alt="Find Activities" src="https://github.com/user-attachments/assets/50708dfa-af86-4913-9bd0-5e8d04b7a6f6" />
