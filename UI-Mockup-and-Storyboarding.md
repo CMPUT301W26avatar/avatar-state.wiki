@@ -51,7 +51,7 @@ User Interface Mockup
 <img width="412" height="917" alt="Mange events_ sort" src="https://github.com/user-attachments/assets/544560d0-d58c-4b48-883f-0424ab9626fc" />
 
 # Profile and Settings
-<img width="412" height="917" alt="Profile" src="https://github.com/user-attachments/assets/b2dc63ee-ba42-4637-8595-a479016aa019" />
+<img width="412" height="917" alt="Profile" src="https://github.com/user-attachments/assets/0a97df81-1b56-49d0-8da9-afacdd68592d" />
 
 # Polling from Wailist
 <img width="412" height="917" alt="Roll Time" src="https://github.com/user-attachments/assets/9ee13833-c33f-4eae-98d2-0a9b176ed91e" />
@@ -67,7 +67,7 @@ User Interface Mockup
 
 # Admin View
 # Admin Profile/Settings
-<img width="412" height="917" alt="Profile for admin" src="https://github.com/user-attachments/assets/4c08f7fa-0b98-49b2-b7d7-9a3cf55d8a32" />
+<img width="412" height="917" alt="Profile for admin" src="https://github.com/user-attachments/assets/fa5564c4-b571-4c36-ab99-18779863b3e6" />
 
 # Browse All Images
 <img width="412" height="917" alt="Browse Images" src="https://github.com/user-attachments/assets/6fcc4a58-dc3e-4479-8a9b-cdfa7bfe4c64" />
