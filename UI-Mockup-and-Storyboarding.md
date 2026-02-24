@@ -65,3 +65,6 @@ User Interface Mockup
 # Waiting List, See who accepted, Declined, and Reroll
 <img width="412" height="917" alt="waiting list-1" src="https://github.com/user-attachments/assets/cd8e55d4-b6b2-40e8-b38d-2175fd5f7a3c" />
 
+# Admin View
+<img width="3402" height="4879" alt="Admin View" src="https://github.com/user-attachments/assets/0d14e16f-a84f-4ed6-839b-b4cb65fc41f9" />
+
