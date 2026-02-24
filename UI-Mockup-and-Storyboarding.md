@@ -2,6 +2,7 @@
 # [Storyboard Sequences](https://www.figma.com/design/AWFOO9LfySNJ0wKgErrpxJ/cmput-301?node-id=70-5519&p=f&t=X6Y8xtzjc2u9mVJ3-0)
 
 # User Interface Mockup
+Sample Components From Mobile Apps – Prototyping Kit (Community), By Renata Porto
 
 ## Login
 <img width="412" height="917" alt="Login" src="https://github.com/user-attachments/assets/a9438fa3-c8fb-4109-90d2-6437a03cb7c7" />
