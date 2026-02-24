@@ -18,6 +18,6 @@ This is the official Wiki for the CMPUT 301 Project made by Team 38 aka team ava
 * [Product Backlog](https://github.com/CMPUT301W26avatar/avatar-state/issues)
 
 ## Initial Phase
-* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W26avatar/avatar/wiki/Initial-User-Interface-Mockups-and-Storyboard-Sequences)](https://github.com/CMPUT301W26avatar/avatar-state/wiki/UI-Mockup-and-Storyboarding)
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W26avatar/avatar/wiki/Initial-User-Interface-Mockups-and-Storyboard-Sequences)
 
 
