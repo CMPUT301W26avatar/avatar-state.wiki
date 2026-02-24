@@ -17,6 +17,6 @@ This is the official Wiki for the CMPUT 301 Project made by Team 38 aka team ava
 1. * [Product Backlog](https://github.com/CMPUT301W26avatar/avatar-state/issues)
 2. * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W26avatar/avatar-state/wiki/UI-Mockup-and-Storyboarding)
 3. * [CRC-Cards (Object-Oriented Analysis)](https://github.com/CMPUT301W26avatar/avatar-state/wiki/CRC-Cards)
-4. Regular and consistent use of GitHub by all team members to share files for the project deliverables, to effectively track issues, and to manage tasks.
+4. * Regular and consistent use of GitHub by all team members to share files for the project deliverables, to effectively track issues, and to manage tasks.
 
 
