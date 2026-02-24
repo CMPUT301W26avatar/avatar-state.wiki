@@ -14,8 +14,17 @@ User Interface Mockup
 # Activities Page
 <img width="412" height="917" alt="Activities" src="https://github.com/user-attachments/assets/bb0c6ef8-3610-4577-849f-3f7bf9fa3265" />
 
+# Find Activities
+<img width="412" height="917" alt="Find Activities" src="https://github.com/user-attachments/assets/50708dfa-af86-4913-9bd0-5e8d04b7a6f6" />
+
 # Checking In
 <img width="412" height="917" alt="Checking In" src="https://github.com/user-attachments/assets/0a1a7b36-41ba-4971-bf8f-481e32e35df8" />
+
+# Find Activities
+<img width="412" height="917" alt="Find Activities" src="https://github.com/user-attachments/assets/50708dfa-af86-4913-9bd0-5e8d04b7a6f6" />
+
+# Event Page
+<img width="412" height="917" alt="Event Page" src="https://github.com/user-attachments/assets/1eb7634e-8673-442a-94e8-4222864b36a9" />
 
 # Create Events
 <img width="412" height="917" alt="Create events" src="https://github.com/user-attachments/assets/a3d5f98d-39ef-43b3-8eeb-daa3bd535b3f" />
