@@ -39,11 +39,12 @@ User Interface Mockup
 <img width="412" height="917" alt="Mange events" src="https://github.com/user-attachments/assets/181f37cb-273a-4c02-9d62-83dac09135dd" />
 
 # Manage Events Sort
-<img width="412" height="917" alt="Mange events_ sort" src="https://github.com/user-attachments/assets/4ae4dbfc-8c66-49
+<img width="412" height="917" alt="Mange events_ sort" src="https://github.com/user-attachments/assets/544560d0-d58c-4b48-883f-0424ab9626fc" />
 
-# Rolling
+# Profile and Settings
 <img width="412" height="917" alt="Profile" src="https://github.com/user-attachments/assets/b2dc63ee-ba42-4637-8595-a479016aa019" />
-fa-bad9-2395477ed8f0" />
+
+# Polling from Wailist
 <img width="412" height="917" alt="Roll Time" src="https://github.com/user-attachments/assets/9ee13833-c33f-4eae-98d2-0a9b176ed91e" />
 <img width="412" height="917" alt="waiting list" src="https://github.com/user-attachments/assets/771151a4-db3b-46d2-9584-42de2bc189ad" />
 <img width="412" height="917" alt="waiting list-1" src="https://github.com/user-attachments/assets/cd8e55d4-b6b2-40e8-b38d-2175fd5f7a3c" />
