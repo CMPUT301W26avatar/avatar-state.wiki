@@ -1,5 +1,5 @@
 
-# [Storyboard Sequen
+# [Storyboard Sequences]
 [Event Lottery Android App.pdf](https://github.com/user-attachments/files/25532967/Event.Lottery.Android.App.pdf)
 ces](https://www.figma.com/board/42npvuakhfjeSroi31j1Ws/Event-Lottery-Android-App?node-id=0-1&p=f&t=YH8IvWBhwYOy40GF-0)
 
