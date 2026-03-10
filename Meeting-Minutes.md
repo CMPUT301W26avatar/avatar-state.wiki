@@ -1,10 +1,9 @@
 # Feb 19th 
-
-Michael (team manager) and 6 group members were present for this team meeting.
-Michael introduced himself as team manager, discussed his role and set expectations for the group project.
-Michael reviewed what counts for participation, (attendance to team meetings, contribution to the project development etc.)
-Michael reviewed the project general outline and deadlines
-Michael reviewed the communication channels (discord server)
+       - Michael (team manager) and 6 group members were present for this team meeting.
+       - Michael introduced himself as team manager, discussed his role and set expectations for the group project.
+       - Michael reviewed what counts for participation, (attendance to team meetings, contribution to the project development etc.)
+       - Michael reviewed the project general outline and deadlines
+       - Michael reviewed the communication channels (discord server)
 
 # Feb 26th 
 
