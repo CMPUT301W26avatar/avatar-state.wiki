@@ -1,4 +1,4 @@
-Feb 19th meeting
+# Feb 19th 
 
 Michael (team manager) and 6 group members were present for this team meeting.
 Michael introduced himself as team manager, discussed his role and set expectations for the group project.
@@ -6,17 +6,15 @@ Michael reviewed what counts for participation, (attendance to team meetings, co
 Michael reviewed the project general outline and deadlines
 Michael reviewed the communication channels (discord server)
 
-Feb 26th meeting
+# Feb 26th 
 
 Michael 
 
 
 
 
-March 5th meeting
-
-meeting minutes: 
-	- Michael suggested we try pairing 
+# March 5th
+	- Michael suggested we try pair programming
 	- We are able to decompose issues into sub-issues incase one portion of an issue is completed and another issue has yet to be completed
 	- Waitlist vs Event collections (can do both)
 	- Notification - what if the user doesn't accept or decline the invitation? - timeout, or organizer cancelled
