@@ -21,4 +21,3 @@
 - Plan for group meetings throughout the next week
 
 # March 12th
-- 
