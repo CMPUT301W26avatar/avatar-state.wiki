@@ -19,3 +19,6 @@
 - Removed sampling issues from the halfway point storyboard.
 - Delegated, assigned some issues for project members. 
 - Plan for group meetings throughout the next week
+
+# March 12th
+- 
