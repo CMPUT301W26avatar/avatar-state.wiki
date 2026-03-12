@@ -6,7 +6,7 @@
 - Michael reviewed the communication channels (discord server)
 
 # Feb 26th 
-
+- Discuss how Device Id sign-in should be handled
 
 
 
