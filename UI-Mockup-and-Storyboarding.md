@@ -48,19 +48,19 @@ Sample Components From Mobile Apps – Prototyping Kit (Community), By Renata Po
 <img width="412" height="917" alt="Event Page" src="https://github.com/user-attachments/assets/11c1d055-7bbf-421d-9623-28faebdbe9dd" />
 
 ## Find Events
-<img width="412" height="917" alt="Find Activies" src="https://github.com/user-attachments/assets/4a7a08bf-c81b-45f3-94c2-8583066d43ba" />
+<img width="1080" height="2400" alt="searchpage" src="https://github.com/user-attachments/assets/a30d290c-a7c7-4d2b-9371-db83cf1a72ba" />
 
 ## Home Page
-<img width="412" height="917" alt="Home Pag" src="https://github.com/user-attachments/assets/5109d975-559d-49cf-9999-6d583f33c572" />
+<img width="1080" height="2400" alt="homepage" src="https://github.com/user-attachments/assets/ec440123-b950-45cb-a728-651a9c9e0d4c" />
 
 ## Manage Events as Organizer
-<img width="412" height="917" alt="Mange events" src="https://github.com/user-attachments/assets/181f37cb-273a-4c02-9d62-83dac09135dd" />
+<img width="1080" height="2400" alt="managepage" src="https://github.com/user-attachments/assets/01c64d55-557d-4aae-aed5-a9af13e99fca" />
 
 ## Manage Events Sort
 <img width="412" height="917" alt="Mange events_ sort" src="https://github.com/user-attachments/assets/544560d0-d58c-4b48-883f-0424ab9626fc" />
 
 ## Profile and Settings
-<img width="412" height="917" alt="Profile" src="https://github.com/user-attachments/assets/0a97df81-1b56-49d0-8da9-afacdd68592d" />
+<img width="1080" height="2400" alt="settingspage" src="https://github.com/user-attachments/assets/c027b797-3013-4043-aa2c-98d8d4cf499d" />
 
 ## Polling from Wailist
 <img width="412" height="917" alt="Roll Time" src="https://github.com/user-attachments/assets/9ee13833-c33f-4eae-98d2-0a9b176ed91e" />
