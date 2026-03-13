@@ -11,7 +11,7 @@
 - Reviewed what each team member did throughout the first week and what their plans are for the upcoming week. Michael gave recommendations/tips/advice on how to approach our issues. (e.g. how we implement our Figma UI into our app)
 - Discussed plans to clean up storyboard and polish Figma UI
 - Discussed firebase and backend
-# <br>Individual:<br>
+### # <br>Individual:<br>
 - Wing finished CRC cards and plans to document a plan for user story 02.06.01
 - Connor starts initial CRC card mock up, plans to get some of the backend rolling - blockers: none
 
@@ -25,7 +25,7 @@
 - Removed sampling issues from the halfway point storyboard.
 - Delegated, assigned some issues for project members. 
 - Plan for group meetings throughout the next week
-<br>Individual:<br>
+### <br>Individual:<br>
 - Connor created a crude version of the app - implementing the backend logic Storage classes, ServiceLocator, FirebaseService, plan to link all of this to Phil's UI components - blockers: none
 
 
@@ -36,6 +36,6 @@
 - README for repo instructions
 - Michael reminded us that we have to acknowledge TA comments from project part 2.
 - Reviewed requirements for project part 3 (code documentation, test cases etc.)
-<br>Individual:<br>
+### <br>Individual:<br>
 - Connor populated recycler views in home, search, manage fragments with backend data, implement edit/create profile, edit/view details event, promote admin, wrote unit tests for AdminActivity, UserDetailsActivity, ProfileFragment. Plans to write javadocs for classes and work on invites/geolocational data/image poster over the next week  - blockers: must decide how to store images
 
