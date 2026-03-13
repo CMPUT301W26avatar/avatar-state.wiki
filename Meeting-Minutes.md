@@ -11,7 +11,7 @@
 - Reviewed what each team member did throughout the first week and what their plans are for the upcoming week. Michael gave recommendations/tips/advice on how to approach our issues. (e.g. how we implement our Figma UI into our app)
 - Discussed plans to clean up storyboard and polish Figma UI
 - Discussed firebase and backend
-### # <br>Individual:<br>
+### <br>Individual:<br>
 - Alvin helped finish storyboard sequences for project part 2. Plans on polishing and cleaning up UI + storyboard formatting - blockers: none.
 - Wing finished CRC cards and plans to document a plan for user story 02.06.01
 - Connor starts initial CRC card mock up, plans to get some of the backend rolling - blockers: none
