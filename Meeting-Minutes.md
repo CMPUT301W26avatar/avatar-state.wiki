@@ -30,7 +30,6 @@
 - Fix documentation from before (not crc, but uml diagram)
 - Next week demo
 - README for repo instructions
-- We all went through what we did this week, what we are going to do, and any blockers (individually shown below).
 - Michael reminded us that we have to acknowledge TA comments from project part 2.
 - Reviewed requirements for project part 3 (code documentation, test cases etc.)
 
