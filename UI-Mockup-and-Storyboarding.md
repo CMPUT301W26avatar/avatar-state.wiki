@@ -12,10 +12,10 @@ Sample Components From Mobile Apps – Prototyping Kit (Community), By Renata Po
 [UI Figma File](https://www.figma.com/design/AWFOO9LfySNJ0wKgErrpxJ/cmput-301?node-id=0-1&p=f&t=KR6XnjBdCGYU5pHc-0)
 
 ## Login
-<img width="412" height="917" alt="Login" src="https://github.com/user-attachments/assets/a9438fa3-c8fb-4109-90d2-6437a03cb7c7" />
+<img width="1080" height="2400" alt="login" src="https://github.com/user-attachments/assets/413f5320-7ef6-4515-9170-0622ad28c5eb" />
 
 ## Sign Up
-<img width="412" height="917" alt="Sign up" src="https://github.com/user-attachments/assets/3439f7c4-7807-4400-a9b3-5a8825063038" />
+<img width="1080" height="2400" alt="signup" src="https://github.com/user-attachments/assets/342dc861-eeda-47ce-8445-f018686f2da1" />
 
 ## Confirm Log Out
 <img width="300" height="661" alt="image" src="https://github.com/user-attachments/assets/db3e6b34-be51-41d9-bca1-9e84feea54b8" />
@@ -61,6 +61,9 @@ Sample Components From Mobile Apps – Prototyping Kit (Community), By Renata Po
 
 ## Profile and Settings
 <img width="1080" height="2400" alt="settingspage" src="https://github.com/user-attachments/assets/c027b797-3013-4043-aa2c-98d8d4cf499d" />
+
+## Notification Settings
+<img width="1080" height="2400" alt="Screenshot_20260313_123057" src="https://github.com/user-attachments/assets/9d0a4ebf-2910-4bca-962a-87f41e0f35b9" />
 
 ## Polling from Wailist
 <img width="412" height="917" alt="Roll Time" src="https://github.com/user-attachments/assets/9ee13833-c33f-4eae-98d2-0a9b176ed91e" />
