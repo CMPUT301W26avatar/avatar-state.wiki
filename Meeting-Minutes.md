@@ -15,6 +15,7 @@
 - Alvin helped finish storyboard sequences for project part 2. Plans on polishing and cleaning up UI + storyboard formatting - blockers: none.
 - Wing finished CRC cards and plans to document a plan for user story 02.06.01
 - Connor starts initial CRC card mock up, plans to get some of the backend rolling - blockers: none
+- Phil designed and storyboard. Plan to do frontend xml - blocks: none
 
 # March 5th meeting
 
@@ -29,6 +30,7 @@
 ### <br>Individual:<br>
 - Alvin helped organize team meetings throughout the week and organized issues/user stories for group members. Plans on working on event details (accept/decline invitations) - blockers: none
 - Connor created a crude version of the app - implementing the backend logic Storage classes, ServiceLocator, FirebaseService, plan to link all of this to Phil's UI components - blockers: none
+- Phil: Completed the most important UI pages - Planned on continuing on doing xml pages, Admin views/permissions, blockers - none
 
 
 # March 12th meeting
@@ -41,4 +43,5 @@
 ### <br>Individual:<br>
 - Alvin implemented accept/decline invitation buttons and backend logic. Modified manageFragment to better pre-populate data when updating events. Implemented waitlist capacity for creating events. Plans to design UML class diagrams for project part 3 deliverables - blockers: none
 - Connor populated recycler views in home, search, manage fragments with backend data, implement edit/create profile, edit/view details event, promote admin, wrote unit tests for AdminActivity, UserDetailsActivity, ProfileFragment. Plans to write javadocs for classes and work on invites/geolocational data/image poster over the next week  - blockers: must decide how to store images
+Phil: Admin views/permissions, settups FCM for notification, created template notification class for future development - plan on setting up image storage, and updating UI mockup, blockers: None
 
