@@ -13,7 +13,7 @@
 - Discussed firebase and backend
 Individual:
 - Wing finished CRC cards and plans to document a plan for user story 02.06.01
-- Connor starts initial CRC card mock up, plans to get some of the backend rolling
+- Connor starts initial CRC card mock up, plans to get some of the backend rolling - blockers: none
 
 # March 5th meeting
 
@@ -26,7 +26,7 @@ Individual:
 - Delegated, assigned some issues for project members. 
 - Plan for group meetings throughout the next week
 Individual:
-- Connor created a crude version of the app - implementing the backend logic Storage classes, ServiceLocator, FirebaseService, plan to link all of this to Phil's UI components
+- Connor created a crude version of the app - implementing the backend logic Storage classes, ServiceLocator, FirebaseService, plan to link all of this to Phil's UI components - blockers: none
 
 
 # March 12th meeting
@@ -37,5 +37,5 @@ Individual:
 - Michael reminded us that we have to acknowledge TA comments from project part 2.
 - Reviewed requirements for project part 3 (code documentation, test cases etc.)
 Individual:
-- Connor populated recycler views in home, search, manage fragments with backend data, implement edit/create profile, edit/view details event, promote admin, wrote unit tests for AdminActivity, UserDetailsActivity, ProfileFragment. Plans to write javadocs for classes and work on invites/geolocational data/image poster over the next week  
+- Connor populated recycler views in home, search, manage fragments with backend data, implement edit/create profile, edit/view details event, promote admin, wrote unit tests for AdminActivity, UserDetailsActivity, ProfileFragment. Plans to write javadocs for classes and work on invites/geolocational data/image poster over the next week  - blockers: must decide how to store images
 
