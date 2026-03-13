@@ -44,4 +44,6 @@
 - Alvin implemented accept/decline invitation buttons and backend logic. Modified manageFragment to better pre-populate data when updating events. Implemented waitlist capacity for creating events. Plans to design UML class diagrams for project part 3 deliverables - blockers: none
 - Connor populated recycler views in home, search, manage fragments with backend data, implement edit/create profile, edit/view details event, promote admin, wrote unit tests for AdminActivity, UserDetailsActivity, ProfileFragment. Plans to write javadocs for classes and work on invites/geolocational data/image poster over the next week  - blockers: must decide how to store images
 Phil: Admin views/permissions, settups FCM for notification, created template notification class for future development - plan on setting up image storage, and updating UI mockup, blockers: None
+- Ken worked on the authentication backend regarding user sign in/out/up logic. Users can now sign up and sign in using an email and password. Anonymous
+  users also will get randomly assigned a username. Plans on finishing up some minor user stories before the project part 3 deadline. Blockers: N/A
 
