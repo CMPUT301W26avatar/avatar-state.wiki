@@ -79,7 +79,7 @@ Sample Components From Mobile Apps – Prototyping Kit (Community), By Renata Po
 
 ## Admin View
 ## Admin Profile/Settings
-<img width="412" height="917" alt="Profile for admin" src="https://github.com/user-attachments/assets/fa5564c4-b571-4c36-ab99-18779863b3e6" />
+<img width="1080" height="2400" alt="Screenshot_20260313_124458" src="https://github.com/user-attachments/assets/3c025ea2-15d2-46e9-a74e-aa193bcf2e0a" />
 
 ## Browse All Images
 <img width="412" height="917" alt="Browse Images" src="https://github.com/user-attachments/assets/6fcc4a58-dc3e-4479-8a9b-cdfa7bfe4c64" />
@@ -88,13 +88,13 @@ Sample Components From Mobile Apps – Prototyping Kit (Community), By Renata Po
 <img width="412" height="917" alt="View Photo" src="https://github.com/user-attachments/assets/92e960be-8647-4552-81ec-36122b275013" />
 
 ## Browse All Events
-<img width="412" height="917" alt="Browse Events" src="https://github.com/user-attachments/assets/fe6d12d9-eab1-4bf2-afd5-06d4b2edc5cb" />
+<img width="1080" height="2400" alt="Screenshot_20260313_124502" src="https://github.com/user-attachments/assets/7d21c207-fcd4-40f9-87b6-04c4fca82151" />
 
 ## Delete Event
 <img width="412" height="917" alt="Remove Image" src="https://github.com/user-attachments/assets/8228fdb0-63fd-419f-8929-d33cf3e90cbc" />
 
 ## Browse All Profiles
-<img width="412" height="917" alt="Browse Profiles" src="https://github.com/user-attachments/assets/f44ce4a2-1acc-4678-ae8c-6522de0fbf62" />
+<img width="1080" height="2400" alt="Screenshot_20260313_124505" src="https://github.com/user-attachments/assets/5b2710f0-c33c-47e6-b982-a5b0ed150695" />
 
 ## Sort
 <img width="412" height="917" alt="Browse Profiles_ sort" src="https://github.com/user-attachments/assets/56798333-c802-436a-8a95-061618cfee94" />
@@ -104,3 +104,6 @@ Sample Components From Mobile Apps – Prototyping Kit (Community), By Renata Po
 
 ## Notification Log
 <img width="412" height="917" alt="Notification Log" src="https://github.com/user-attachments/assets/82f09151-3f98-488f-b3e1-bc44fcafbc6d" />
+
+## View requests for Admin
+<img width="1080" height="2400" alt="Screenshot_20260313_124546" src="https://github.com/user-attachments/assets/1eb24487-7e78-443e-9168-23bbe3edb15d" />
