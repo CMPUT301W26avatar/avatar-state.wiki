@@ -47,3 +47,7 @@ Phil: Admin views/permissions, settups FCM for notification, created template no
 - Ken worked on the authentication backend regarding user sign in/out/up logic. Users can now sign up and sign in using an email and password. Anonymous
   users also will get randomly assigned a username. Plans on finishing up some minor user stories before the project part 3 deadline. Blockers: N/A
 
+# March 19th Meeting
+
+### Individual:
+- Connor wrote javadocs for classes (w/ help from Alvin), created InviteDashboardActivity that shows invited/accepted/declined entrants inside of EventDetailsActivity
