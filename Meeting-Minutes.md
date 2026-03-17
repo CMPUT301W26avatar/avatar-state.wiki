@@ -50,4 +50,4 @@ Phil: Admin views/permissions, settups FCM for notification, created template no
 # March 19th Meeting
 
 ### Individual:
-- Connor wrote javadocs for classes (w/ help from Alvin), created InviteDashboardActivity that shows invited/accepted/declined entrants inside of EventDetailsActivity, fixed bugs in ManageFragment create/update events, 
+- Connor wrote javadocs for classes (w/ help from Alvin), created InviteDashboardActivity that shows invited/accepted/declined entrants inside of EventDetailsActivity, fixed bugs in ManageFragment create/update events, added EventAddress and UserAddress model classes for geo data
