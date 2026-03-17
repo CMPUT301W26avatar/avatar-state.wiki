@@ -48,6 +48,9 @@ Phil: Admin views/permissions, settups FCM for notification, created template no
   users also will get randomly assigned a username. Plans on finishing up some minor user stories before the project part 3 deadline. Blockers: N/A
 
 # March 19th Meeting
+Project Part 3 Demo!!!
+- Meet before the lab demo to discuss/prepare/test-run the demo
+
 
 ### Individual:
 - Connor wrote javadocs for classes (w/ help from Alvin), created InviteDashboardActivity that shows invited/accepted/declined entrants inside of EventDetailsActivity, fixed bugs in ManageFragment create/update events, added EventAddress and UserAddress model classes for geo data
