@@ -53,4 +53,4 @@ Project Part 3 Demo!!!
 
 
 ### Individual:
-- Connor wrote javadocs for classes (w/ help from Alvin), created InviteDashboardActivity that shows invited/accepted/declined entrants inside of EventDetailsActivity, fixed bugs in ManageFragment create/update events, added geo data to create/update events and to user account center>privacy
+- Connor wrote javadocs for classes (w/ help from Alvin), created InviteDashboardActivity that shows invited/accepted/declined entrants inside of EventDetailsActivity, fixed bugs in ManageFragment create/update events, added geo data to create/update events and to user account center>privacy, add EventMapActivity that shows all joined UserAddresses and EventAddress
