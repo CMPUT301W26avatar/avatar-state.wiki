@@ -60,4 +60,9 @@ Connor plans to finish US 01.08.01 and US 01.08.02 (Implement Comments)
 Wing plans to finish US US 02.06.05 and US 01.01.05
 
 Ken plans to finish QR code 
+
+# March 26th Meeting
+
+### Individual
+- Connor implemented private events creation/invites/notifications, posting/viewing comments
  
