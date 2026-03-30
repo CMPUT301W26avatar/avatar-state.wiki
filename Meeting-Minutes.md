@@ -69,6 +69,8 @@ Ken plans to finish QR code
 
 
 # April 2nd Meeting
+Final Team Meeting with Michael
+- Meeting on tuesday Mar 31 for finishing up remaining user stories
 
 ### Individual
 - Connor implemented coorganizer invites, noti.s for coorganizer/private invites, EventAnnouncements (generic noti.s) and UserAvailability
