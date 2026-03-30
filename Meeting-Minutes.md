@@ -64,5 +64,12 @@ Ken plans to finish QR code
 # March 26th Meeting
 
 ### Individual
-- Connor implemented private events creation/invites/notifications, posting/viewing comments
+- Connor implemented private events creation/invites/notifications, posting/viewing comments, plans to finish coorganizer invites and noti.s for private/coorganizer invites, and other misc. issues
+
+
+
+# April 2nd Meeting
+
+### Individual
+- Connor implemented coorganizer invites, noti.s for coorganizer/private invites, EventAnnouncements (generic noti.s) and UserAvailability
  
