@@ -1,8 +1,8 @@
 
 # [Storyboard Sequences]
 (https://www.figma.com/board/42npvuakhfjeSroi31j1Ws/Event-Lottery-Android-App?node-id=0-1&p=f&t=YH8IvWBhwYOy40GF-0)
-<img width="960" height="688" alt="Event Lottery Android App" src="https://github.com/user-attachments/assets/da215e50-4b5e-4958-bd41-7e41bbf6f055" />
-<img alt="Screenshot 2026-04-06 170158" src="https://github.com/user-attachments/assets/a781d1f7-37cf-4e1d-83b8-7dc992ec9f52" />
+<img width="7000" height="5099" alt="Event Lottery Android App(1)" src="https://github.com/user-attachments/assets/1e9d8e4e-354d-4048-9a7e-47b9b337863f" />
+
 
 ## Entrant View
 <img alt="Entrant Actions" src="https://github.com/user-attachments/assets/c11d927a-4248-4d29-95d6-3a44bb19ffda" />
