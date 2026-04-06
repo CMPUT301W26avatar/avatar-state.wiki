@@ -1,1 +1,1 @@
-- Fixed consistency of javadoc comments and coding convention.
+- Fixed consistency of javadoc comments and coding convention as mentioned in TA feedback.
