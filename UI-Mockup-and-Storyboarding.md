@@ -7,7 +7,7 @@ ces](https://www.figma.com/board/42npvuakhfjeSroi31j1Ws/Event-Lottery-Android-Ap
 <img alt="Entrant Actions" src="https://github.com/user-attachments/assets/c11d927a-4248-4d29-95d6-3a44bb19ffda" />
 
 ## Organizer View
-<img alt="Event Lottery Android App" src="https://github.com/user-attachments/assets/49749712-f60e-498e-9d3d-4d6c512d8d5f" />
+<img width="1032" height="807" alt="image" src="https://github.com/user-attachments/assets/e950af4f-cb06-4d0c-8b26-d7962285db2f" />
 
 ## Admin Board
 <img alt="admin" src="https://github.com/user-attachments/assets/9c17297e-c491-451a-b6db-95aa8b1978bb" />
