@@ -63,7 +63,11 @@ Ken plans to finish QR code
 
 # March 26th Meeting
 
-### Individual
+
+- Michael mentioned how project part 4 and presentation is marked
+- Michael clarified the definition of story 1.2.3, we must show the list of events the user has ever been a part of (waitlist, invited, enrolled etc.)
+
+### Individual:
 - Connor implemented private events creation/invites/notifications, posting/viewing comments, plans to finish coorganizer invites and noti.s for private/coorganizer invites, and other misc. issues
 - Phil recap what he did last week (delete comments), what he will work on next week (storage of photos), no blockers
 - Alvin recap what he did last week (testing prs, upgrading firebase plan), will work on notifications, no blockers
@@ -71,19 +75,9 @@ Ken plans to finish QR code
 - Ken worked on QR codes last week, will work on user availability, no blockers
 - Connor worked on . Connor will work on cancelling entrants functionality and improving UI of the app (make it look more aesthetic and professional).
 
-- Michael mentioned how project part 4 and presentation is marked
-- Michael clarified the definition of story 1.2.3, we must show the list of events the user has ever been a part of (waitlist, invited, enrolled etc.)
-
 # April 2nd Meeting
 Final Team Meeting with Michael
 - Meeting on tuesday Mar 31 for finishing up remaining user stories
-
-### Individual
-- Connor implemented coorganizer invites, noti.s for coorganizer/private invites, EventAnnouncements (generic noti.s) and UserAvailability
-- Phil and Khaleel worked on notifications last week. 
-- Phil worked on image posters is working on his emulator but is not working on other emulators.
-
-
 - Michael details about presentation: stick to 3 minutes strict, henry will stop on the 3 minute mark.
 - One minute to setup, have everything ready before you setup. 
 - Prepare for questions, michael suggests we can ask him to set up a question for us to make us look better.
@@ -91,3 +85,8 @@ Final Team Meeting with Michael
 - Practice beforehand and test devices beforehand for the demo.
 - Its a skit, the goal is to sell the app. Everyone in the room are potential users. Nobody else is looking at the code just Michael. Fake it till u make it.
 - README: Michael says readme is not exactly necessary and will just be extra. He said it will be helpful for resumes to set up screenshots, how to run app etc.
+
+### Individual:
+- Connor implemented coorganizer invites, noti.s for coorganizer/private invites, EventAnnouncements (generic noti.s) and UserAvailability
+- Phil and Khaleel worked on notifications last week. 
+- Phil worked on image posters is working on his emulator but is not working on other emulators.
