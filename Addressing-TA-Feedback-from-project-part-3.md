@@ -1,1 +1,2 @@
-- Fixed consistency of javadoc comments and coding convention as mentioned in TA feedback.
+- Improved consistency of javadoc comments as mentioned in TA feedback.
+- Improved clarity of toast messages.
