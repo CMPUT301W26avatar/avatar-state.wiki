@@ -21,7 +21,7 @@ Sample Components From Mobile Apps – Prototyping Kit (Community), By Renata Po
 [UI Figma File](https://www.figma.com/design/AWFOO9LfySNJ0wKgErrpxJ/cmput-301?node-id=0-1&p=f&t=KR6XnjBdCGYU5pHc-0)
 
 ## Login
-<img alt="login" src="https://github.com/user-attachments/assets/413f5320-7ef6-4515-9170-0622ad28c5eb" />
+<img width="1080" height="2400" alt="Screenshot_20260406_143537" src="https://github.com/user-attachments/assets/d6225ac4-b42e-4902-b8e8-03a18d805123" />
 
 ## Sign Up
 <img alt="signup" src="https://github.com/user-attachments/assets/342dc861-eeda-47ce-8445-f018686f2da1" />
