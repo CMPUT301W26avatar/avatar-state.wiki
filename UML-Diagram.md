@@ -4,4 +4,4 @@ Open image in new tab to zoom in on specific classes:
 
 
 ![Team_Avatar_LotteryApp_UML drawio](https://github.com/user-attachments/assets/30151258-8d43-48e9-b894-5ecc3410b5b4)
-<img width="2002" height="2016" alt="Team_Avatar_LotteryApp_UML drawio" src="https://github.com/user-attachments/assets/bf106138-3023-4b38-b153-47e1791b5ae3" />
+<img width="1920" height="1080" alt="Team_Avatar_LotteryApp_UML drawio" src="https://github.com/user-attachments/assets/bf106138-3023-4b38-b153-47e1791b5ae3" />
