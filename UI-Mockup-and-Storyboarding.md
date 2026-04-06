@@ -66,7 +66,7 @@ Sample Components From Mobile Apps – Prototyping Kit (Community), By Renata Po
 <img width="1080" height="2400" alt="Screenshot_20260406_152228" src="https://github.com/user-attachments/assets/61e55981-be30-4eee-b8db-f1925a124d94" />
 
 ## Notification Settings
-<img width="1080" height="2400" alt="Screenshot_20260406_152942" src="https://github.com/user-attachments/assets/7fab67a4-7056-461d-a2fa-84e36801fa83" />
+<img width="1080" height="2424" alt="Screenshot_20260406_165128" src="https://github.com/user-attachments/assets/ddf9220f-37e8-4bb0-a1c9-bbbaef764607" />
 
 ## Personal Details
 <img width="1080" height="2400" alt="Screenshot_20260406_152726" src="https://github.com/user-attachments/assets/b914f032-8777-4f12-b71f-aa77a242dd7b" />
