@@ -36,22 +36,22 @@ Sample Components From Mobile Apps – Prototyping Kit (Community), By Renata Po
 <img width="412" height="917" alt="Checking In" src="https://github.com/user-attachments/assets/4157c48b-ba83-40cb-ab4c-c490f227f3a6" />
 
 ## Create Events
-<img width="412" height="917" alt="Create events" src="https://github.com/user-attachments/assets/7d86b368-5bd5-4ecc-90f4-d71c7440f099" />
+<img width="1080" height="2400" alt="Screenshot_20260406_151709" src="https://github.com/user-attachments/assets/66e4bfa5-dcea-4ce5-93bc-76c22b05615b" />
 
 ## Create Events Calendar
-<img width="412" height="917" alt="Create events_ Calendar" src="https://github.com/user-attachments/assets/45c5167f-78ea-4152-8434-6342b7523b63" />
+<img width="1080" height="2400" alt="Screenshot_20260406_151737" src="https://github.com/user-attachments/assets/6682389b-31e2-4889-8243-1cbf955d6fad" />
 
 ## Edit Event
-<img width="412" height="917" alt="Edit events" src="https://github.com/user-attachments/assets/6e18502c-eac0-446e-96ce-9656eb28b3a6" />
+<img width="1080" height="2400" alt="Screenshot_20260406_151755" src="https://github.com/user-attachments/assets/b115a307-898b-4e87-9581-10377c53e0bb" />
 
 ## Edit Event Calendar
-<img width="412" height="917" alt="Edit events_ Calendar" src="https://github.com/user-attachments/assets/1b4aeef1-f2c4-4113-be01-69dacc13a480" />
+<img width="1080" height="2400" alt="Screenshot_20260406_151804" src="https://github.com/user-attachments/assets/367ca928-b641-451c-92ab-cc470daf0662" />
 
 ## Create QR code
-<img width="412" height="917" alt="Edit events-1" src="https://github.com/user-attachments/assets/97930a09-37af-4ece-a045-eca6c273bc02" />
+<img width="1080" height="2400" alt="Screenshot_20260406_151832" src="https://github.com/user-attachments/assets/b01ecd62-5d0b-4959-aad6-0bfdbb67a393" />
 
 ## Event Page, Join Event
-<img width="412" height="917" alt="Event Page" src="https://github.com/user-attachments/assets/11c1d055-7bbf-421d-9623-28faebdbe9dd" />
+<img width="1080" height="2400" alt="Screenshot_20260406_151916" src="https://github.com/user-attachments/assets/00b0f1bf-6ac5-47b6-9fd0-9aba82ae59b9" />
 
 ## Find Events
 <img width="1080" height="2400" alt="searchpage" src="https://github.com/user-attachments/assets/a30d290c-a7c7-4d2b-9371-db83cf1a72ba" />
