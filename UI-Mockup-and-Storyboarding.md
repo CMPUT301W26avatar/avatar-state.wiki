@@ -27,7 +27,7 @@ Sample Components From Mobile Apps – Prototyping Kit (Community), By Renata Po
 <img alt="signup" src="https://github.com/user-attachments/assets/342dc861-eeda-47ce-8445-f018686f2da1" />
 
 ## Checking In
-<img width="412" height="917" alt="Checking In" src="https://github.com/user-attachments/assets/4157c48b-ba83-40cb-ab4c-c490f227f3a6" />
+<img width="1012" height="2200" alt="image" src="https://github.com/user-attachments/assets/8f6e37a7-109a-4e00-82fa-3d359331f2dc" />
 
 ## Create Events
 <img width="1080" height="2400" alt="Screenshot_20260406_151709" src="https://github.com/user-attachments/assets/66e4bfa5-dcea-4ce5-93bc-76c22b05615b" />
