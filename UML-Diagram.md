@@ -9,3 +9,4 @@ Open image in new tab to zoom in on specific classes:
 ![Team_Avatar_LotteryApp_UML drawio (2)](https://github.com/user-attachments/assets/6b0625fc-8528-405a-8d12-b07933e4690c)
 ![Team_Avatar_LotteryApp_UML drawio (3)](https://github.com/user-attachments/assets/7d2188c8-8ca3-40e0-ba2b-57d9a43ac6ab)
 ![Team_Avatar_LotteryApp_UML drawio (4)](https://github.com/user-attachments/assets/86498ed0-92aa-4c9a-b2c9-b1662c039de0)
+![Team_Avatar_LotteryApp_UML drawio (5)](https://github.com/user-attachments/assets/db3ce3d6-7872-48b5-b829-3df88d25ddbb)
