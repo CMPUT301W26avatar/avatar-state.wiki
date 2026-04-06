@@ -26,12 +26,6 @@ Sample Components From Mobile Apps – Prototyping Kit (Community), By Renata Po
 ## Sign Up
 <img alt="signup" src="https://github.com/user-attachments/assets/342dc861-eeda-47ce-8445-f018686f2da1" />
 
-## Activies
-<img width="1080" height="2400" alt="searchpage" src="https://github.com/user-attachments/assets/de3806fe-eb3a-4f0f-a68d-79890716ca71" />
-
-## Activities Filters
-<img width="1080" height="2400" alt="Screenshot_20260406_151557" src="https://github.com/user-attachments/assets/2fe5fbd6-b76d-41c1-942e-3af633934123" />
-
 ## Checking In
 <img width="412" height="917" alt="Checking In" src="https://github.com/user-attachments/assets/4157c48b-ba83-40cb-ab4c-c490f227f3a6" />
 
@@ -58,6 +52,12 @@ Sample Components From Mobile Apps – Prototyping Kit (Community), By Renata Po
 
 ## Home Page
 <img width="1080" height="2400" alt="homepage" src="https://github.com/user-attachments/assets/ec440123-b950-45cb-a728-651a9c9e0d4c" />
+
+## Activies
+<img width="1080" height="2400" alt="searchpage" src="https://github.com/user-attachments/assets/de3806fe-eb3a-4f0f-a68d-79890716ca71" />
+
+## Activities Filters
+<img width="1080" height="2400" alt="Screenshot_20260406_151557" src="https://github.com/user-attachments/assets/2fe5fbd6-b76d-41c1-942e-3af633934123" />
 
 ## Manage Events as Organizer
 <img width="1080" height="2400" alt="managepage" src="https://github.com/user-attachments/assets/01c64d55-557d-4aae-aed5-a9af13e99fca" />
