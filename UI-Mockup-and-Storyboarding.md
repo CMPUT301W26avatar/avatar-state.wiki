@@ -13,9 +13,6 @@ ces](https://www.figma.com/board/42npvuakhfjeSroi31j1Ws/Event-Lottery-Android-Ap
 ## Admin Board
 <img alt="admin" src="https://github.com/user-attachments/assets/9c17297e-c491-451a-b6db-95aa8b1978bb" />
 
-## OverView
-<img alt="Event Lottery Android App (1)" src="https://github.com/user-attachments/assets/f580956f-96f5-41bc-9840-63dd1e1a4247" />
-
 # User Interface Mockup
 Sample Components From Mobile Apps – Prototyping Kit (Community), By Renata Porto
 
