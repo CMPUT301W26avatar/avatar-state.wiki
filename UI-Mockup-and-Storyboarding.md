@@ -10,7 +10,7 @@ ces](https://www.figma.com/board/42npvuakhfjeSroi31j1Ws/Event-Lottery-Android-Ap
 <img alt="Event Lottery Android App" src="https://github.com/user-attachments/assets/49749712-f60e-498e-9d3d-4d6c512d8d5f" />
 
 ## Admin Board
-<img alt="Admin Actions" src="https://github.com/user-attachments/assets/415f4701-57d8-4404-b2bd-072ac24134f2" />
+<img width="4418" height="4818" alt="admin" src="https://github.com/user-attachments/assets/9c17297e-c491-451a-b6db-95aa8b1978bb" />
 
 ## OverView
 <img alt="Event Lottery Android App (1)" src="https://github.com/user-attachments/assets/f580956f-96f5-41bc-9840-63dd1e1a4247" />
