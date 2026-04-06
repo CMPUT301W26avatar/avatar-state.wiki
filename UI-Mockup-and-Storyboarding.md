@@ -88,7 +88,7 @@ Sample Components From Mobile Apps – Prototyping Kit (Community), By Renata Po
 <img width="1080" height="2400" alt="Screenshot_20260313_124458" src="https://github.com/user-attachments/assets/3c025ea2-15d2-46e9-a74e-aa193bcf2e0a" />
 
 ## Browse All Images
-<img width="412" height="917" alt="Browse Images" src="https://github.com/user-attachments/assets/6fcc4a58-dc3e-4479-8a9b-cdfa7bfe4c64" />
+<img width="1080" height="2424" alt="Screenshot_20260406_165052" src="https://github.com/user-attachments/assets/b2b7f577-ccb2-42ba-9553-82e983e26e73" />
 
 ## View and Delete Image
 <img width="412" height="917" alt="View Photo" src="https://github.com/user-attachments/assets/92e960be-8647-4552-81ec-36122b275013" />
