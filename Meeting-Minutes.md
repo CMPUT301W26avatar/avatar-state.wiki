@@ -61,6 +61,8 @@ Wing plans to finish US US 02.06.05 and US 01.01.05
 
 Ken plans to finish QR code 
 
+Phil plans on doing delete comments as admin and organizer, blocker: comments
+
 # March 26th Meeting
 
 
@@ -89,4 +91,4 @@ Final Team Meeting with Michael
 ### Individual:
 - Connor implemented coorganizer invites, noti.s for coorganizer/private invites, EventAnnouncements (generic noti.s) and UserAvailability
 - Phil and Khaleel worked on notifications last week. 
-- Phil worked on image posters is working on his emulator but is not working on other emulators.
+- Phil finished posters
