@@ -51,22 +51,19 @@ Sample Components From Mobile Apps – Prototyping Kit (Community), By Renata Po
 <img width="1080" height="2400" alt="searchpage" src="https://github.com/user-attachments/assets/a30d290c-a7c7-4d2b-9371-db83cf1a72ba" />
 
 ## Home Page
-<img width="1080" height="2400" alt="homepage" src="https://github.com/user-attachments/assets/ec440123-b950-45cb-a728-651a9c9e0d4c" />
+<img width="1080" height="2400" alt="Screenshot_20260406_152120" src="https://github.com/user-attachments/assets/68f3329e-afc0-4099-b4bd-1f16a71e3e56" />
 
-## Activies
+## Search Events
 <img width="1080" height="2400" alt="searchpage" src="https://github.com/user-attachments/assets/de3806fe-eb3a-4f0f-a68d-79890716ca71" />
 
-## Activities Filters
+## Search Events Filters
 <img width="1080" height="2400" alt="Screenshot_20260406_151557" src="https://github.com/user-attachments/assets/2fe5fbd6-b76d-41c1-942e-3af633934123" />
 
 ## Manage Events as Organizer
-<img width="1080" height="2400" alt="managepage" src="https://github.com/user-attachments/assets/01c64d55-557d-4aae-aed5-a9af13e99fca" />
-
-## Manage Events Sort
-<img width="412" height="917" alt="Mange events_ sort" src="https://github.com/user-attachments/assets/544560d0-d58c-4b48-883f-0424ab9626fc" />
+<img width="1080" height="2400" alt="Screenshot_20260406_152158" src="https://github.com/user-attachments/assets/7b35eaf6-3936-409a-9ff7-b80d8448e163" />
 
 ## Profile and Settings
-<img width="1080" height="2400" alt="settingspage" src="https://github.com/user-attachments/assets/c027b797-3013-4043-aa2c-98d8d4cf499d" />
+<img width="1080" height="2400" alt="Screenshot_20260406_152228" src="https://github.com/user-attachments/assets/61e55981-be30-4eee-b8db-f1925a124d94" />
 
 ## Notification Settings
 <img width="1080" height="2400" alt="Screenshot_20260313_123057" src="https://github.com/user-attachments/assets/9d0a4ebf-2910-4bca-962a-87f41e0f35b9" />
